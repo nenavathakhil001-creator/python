@@ -1,0 +1,6 @@
+with open('students.txt', 'w') as file:
+    for i in range(5):
+        name = input(f"Enter the name of student {i+1}: ")
+        file.write(name + '\n')
+
+print("Student names have been written to students.txt")

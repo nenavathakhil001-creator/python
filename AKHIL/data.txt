@@ -1,0 +1,15 @@
+# f = open("data.txt","r")
+# print(f.read(1))
+# print(f.read(5))
+# f.close()
+
+# f = open("data.txt","r")
+# print(f.readline())
+# print(f.readline())
+# f.close()
+
+# f = open ("data.txt","r")
+# lines = f.readlines()
+# print(lines)
+# f.close()
+
